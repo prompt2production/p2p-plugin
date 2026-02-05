@@ -1,0 +1,81 @@
+{
+  "name": "prompt2production",
+  "version": "1.0.0",
+  "description": "Claude Code plugin for the Prompt2Production AI-driven development methodology",
+  "main": "index.js",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "plugin",
+    "prompt2production",
+    "p2p",
+    "ai",
+    "development",
+    "methodology"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prompt2production/p2p-plugin.git"
+  },
+  "files": [
+    "index.js",
+    "skills/",
+    "templates/"
+  ],
+  "claudePlugin": {
+    "name": "prompt2production",
+    "description": "AI-driven development methodology with structured planning and progress tracking",
+    "skills": [
+      {
+        "name": "p2p:init",
+        "description": "Initialize Prompt2Production in current project",
+        "file": "skills/init.md",
+        "userInvocable": true
+      },
+      {
+        "name": "p2p:project",
+        "description": "Define project brief (triggered by 'Project:' prefix)",
+        "file": "skills/project.md",
+        "triggers": ["^Project:"]
+      },
+      {
+        "name": "p2p:design",
+        "description": "Generate design system (triggered by 'Design system:' prefix)",
+        "file": "skills/design.md",
+        "triggers": ["^Design system:"]
+      },
+      {
+        "name": "p2p:features",
+        "description": "Create feature roadmap (triggered by 'Plan features:' prefix)",
+        "file": "skills/features.md",
+        "triggers": ["^Plan features:"]
+      },
+      {
+        "name": "p2p:feature",
+        "description": "Plan a single feature (triggered by 'Plan feature:' prefix)",
+        "file": "skills/feature.md",
+        "triggers": ["^Plan feature:"]
+      },
+      {
+        "name": "p2p:build",
+        "description": "Start Ralph loop for current feature",
+        "file": "skills/build.md",
+        "userInvocable": true
+      },
+      {
+        "name": "p2p:status",
+        "description": "Show progress status in terminal",
+        "file": "skills/status.md",
+        "userInvocable": true
+      },
+      {
+        "name": "p2p:complete",
+        "description": "Mark feature complete (triggered by 'Feature complete:' prefix)",
+        "file": "skills/complete.md",
+        "triggers": ["^Feature complete:"]
+      }
+    ]
+  }
+}

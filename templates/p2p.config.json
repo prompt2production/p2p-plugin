@@ -1,0 +1,10 @@
+{
+  "projectName": "",
+  "description": "",
+  "testCommand": "npm run test",
+  "e2eCommand": "npx playwright test",
+  "buildCommand": "npm run build",
+  "framework": "nextjs",
+  "currentFeature": null,
+  "featuresPlanned": false
+}
